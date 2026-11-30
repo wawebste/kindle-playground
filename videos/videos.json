@@ -78,6 +78,12 @@
  ],
  "videos": [
   {
+   "id": "AILPonCjCQg",
+   "title": "Verandah Santa Snowglobe Cake with Myf vs Rove ☃️ 🎅 🎂 ! | Bluey Cake Off | Bluey",
+   "published": "2026-11-30T14:20:10+00:00",
+   "channel": "UCVzLLZkDuFGAE2BGdBuBNBg"
+  },
+  {
    "id": "vlBY3p2VkDU",
    "title": "The California Supervolcano Nobody Is Talking About (But They Should)",
    "published": "2026-11-30T01:00:25+00:00",
@@ -247,13 +253,13 @@
   },
   {
    "id": "klyUCpCmgz8",
-   "title": "Engineers vs Dangerous Downhill Race",
+   "title": "Engineers vs Extreme Downhill Race",
    "published": "2026-11-27T14:00:13+00:00",
    "channel": "UC513PdAP2-jWkJunTh5kXRw"
   },
   {
    "id": "cmGMlzXlbUQ",
-   "title": "Catching Lightning in a Bottle",
+   "title": "I Caught Lightning in a Bottle",
    "published": "2026-11-27T14:00:02+00:00",
    "channel": "UCY1kMZp36IQSyNx_9h4mpCg"
   },
@@ -667,7 +673,7 @@
   },
   {
    "id": "9ZqdgmaO6gM",
-   "title": "$1 vs $10,000 Cooking Challenge",
+   "title": "I Cooked With $1 vs $10,000",
    "published": "2026-11-07T17:00:35+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -778,12 +784,6 @@
    "title": "🪄 Nanny Plum Loses Her Magic Licence! 🐸 | Ben & Holly | Cartoons for Kids",
    "published": "2026-11-02T11:30:18+00:00",
    "channel": "UC2UhuvjTIrR0Ck2KrkvRcuA"
-  },
-  {
-   "id": "_7DlU7EFpDY",
-   "title": "2 HOURS | Bluey & Bingo's Toy Store Game with Bandit 🦄 🤔 | The Quiet Game 🤫 | Bluey",
-   "published": "2026-11-01T16:00:13+00:00",
-   "channel": "UCVzLLZkDuFGAE2BGdBuBNBg"
   },
   {
    "id": "im0KvGTKJJk",
@@ -1195,13 +1195,13 @@
   },
   {
    "id": "KqTAVprbJmg",
-   "title": "I Ate $100,000 Hotel Food!",
+   "title": "$1 vs $100,000 Hotel Food",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
   {
    "id": "oJhdpGp2r-8",
-   "title": "I Cooked Soccer Stars Their FAVORITE Food!",
+   "title": "I Cooked For EVERY Soccer Star",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1219,25 +1219,25 @@
   },
   {
    "id": "GPgW3MWmQwM",
-   "title": "I Ate Rare Food In EVERY Color!",
+   "title": "I Ate Rare Food In Every Color",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
   {
    "id": "IzGqMpBIs8o",
-   "title": "I Cooked Against YouTube's Best Chefs",
+   "title": "I Challenged EVERY YouTube Chef",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
   {
    "id": "zpIhFHYFeew",
-   "title": "I Ate A Sandwich From EVERY Country",
+   "title": "Which Country Makes The Best Sandwich?",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
   {
    "id": "kIB-ypmiIzo",
-   "title": "I Ate Breakfast From EVERY Country",
+   "title": "I Ate Breakfast From Every Country",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1543,7 +1543,7 @@
   },
   {
    "id": "1fGScw5eX0M",
-   "title": "I Ate Every Level Of Spicy Food",
+   "title": "10 Levels Of Spicy Food",
    "published": "2026-09-12T16:00:00+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1932,5 +1932,5 @@
    "upnext": true
   }
  ],
- "updated": "2026-11-30T02:46:04Z"
+ "updated": "2026-11-30T22:43:03Z"
 }
