@@ -78,6 +78,24 @@
  ],
  "videos": [
   {
+   "id": "vlBY3p2VkDU",
+   "title": "The California Supervolcano Nobody Is Talking About (But They Should)",
+   "published": "2026-11-30T01:00:25+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
+   "id": "CjWH84VPAV4",
+   "title": "California’s Worst Nightmare: The Double Earthquake Threat Nobody Is Ready For!",
+   "published": "2026-11-30T00:00:21+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
+   "id": "DMtxyp5hI70",
+   "title": "Megalodon Wasn't Just a Bigger Great White – Scientists Got It Wrong",
+   "published": "2026-11-29T23:00:34+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
    "id": "lr2DPiKZw98",
    "title": "I Built GIANT LEGO Mosaics of My Cats!",
    "published": "2026-11-29T17:00:34+00:00",
@@ -163,7 +181,7 @@
   },
   {
    "id": "DrMw8fOxTGk",
-   "title": "I Tried The World’s Best Restaurants",
+   "title": "Which Country Has The Best Restaurant?",
    "published": "2026-11-28T17:00:11+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -229,13 +247,13 @@
   },
   {
    "id": "klyUCpCmgz8",
-   "title": "Engineers vs Red Bull's Craziest Race",
+   "title": "Engineers vs Dangerous Downhill Race",
    "published": "2026-11-27T14:00:13+00:00",
    "channel": "UC513PdAP2-jWkJunTh5kXRw"
   },
   {
    "id": "cmGMlzXlbUQ",
-   "title": "I Caught Lightning in a Bottle",
+   "title": "Catching Lightning in a Bottle",
    "published": "2026-11-27T14:00:02+00:00",
    "channel": "UCY1kMZp36IQSyNx_9h4mpCg"
   },
@@ -348,28 +366,10 @@
    "channel": "UCAOtE1V7Ots4DjM8JLlrYgg"
   },
   {
-   "id": "K-Fv4UQuxLg",
-   "title": "This Nonexistent Island Keep Showing Up on Maps",
-   "published": "2026-11-24T00:00:20+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
-  },
-  {
-   "id": "CPgATAeKuzU",
-   "title": "This US Volcano Could Kill 90,000 People Without Erupting",
-   "published": "2026-11-23T23:00:20+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
-  },
-  {
    "id": "O2RPFZBwWq0",
    "title": "2 HOURS 🚘 | Bluey and Bingo on the Road Trip! ☺️ | Bluey",
    "published": "2026-11-23T16:00:17+00:00",
    "channel": "UCVzLLZkDuFGAE2BGdBuBNBg"
-  },
-  {
-   "id": "BPOU--ty3r8",
-   "title": "Scientists Found a Terrifying Predator in Antarctica",
-   "published": "2026-11-23T01:00:01+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
   },
   {
    "id": "A4MXjKdbU7U",
@@ -1195,19 +1195,19 @@
   },
   {
    "id": "KqTAVprbJmg",
-   "title": "I Ate $100,000 Hotel Food",
+   "title": "I Ate $100,000 Hotel Food!",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
   {
    "id": "oJhdpGp2r-8",
-   "title": "I Cooked For EVERY Soccer Star",
+   "title": "I Cooked Soccer Stars Their FAVORITE Food!",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
   {
    "id": "4mGVkTCx2ls",
-   "title": "I Tried $100,000 Exotic Food",
+   "title": "$1 vs $100,000 Exotic Food",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1219,7 +1219,7 @@
   },
   {
    "id": "GPgW3MWmQwM",
-   "title": "I Ate Rare Food In Every Color",
+   "title": "I Ate Rare Food In EVERY Color!",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1231,13 +1231,13 @@
   },
   {
    "id": "zpIhFHYFeew",
-   "title": "Which Country Makes The Best Sandwich?",
+   "title": "I Ate A Sandwich From EVERY Country",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
   {
    "id": "kIB-ypmiIzo",
-   "title": "I Ate Breakfast From Every Country",
+   "title": "I Ate Breakfast From EVERY Country",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1477,7 +1477,7 @@
   },
   {
    "id": "tP_x_ctVz3Y",
-   "title": "I Cooked Every YouTubers Last Meal",
+   "title": "YouTubers Strangest Last Meals",
    "published": "2026-10-03T16:00:12+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1543,7 +1543,7 @@
   },
   {
    "id": "1fGScw5eX0M",
-   "title": "I Ate EVERY Level Of Spicy Food!",
+   "title": "I Ate Every Level Of Spicy Food",
    "published": "2026-09-12T16:00:00+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1932,5 +1932,5 @@
    "upnext": true
   }
  ],
- "updated": "2026-11-29T17:57:54Z"
+ "updated": "2026-11-30T02:46:04Z"
 }
