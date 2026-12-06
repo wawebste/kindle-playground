@@ -78,9 +78,27 @@
  ],
  "videos": [
   {
+   "id": "VthjkjI4Z2A",
+   "title": "Scientists Found a 2-Billion-Year-Old Nuclear Reactor",
+   "published": "2026-12-06T00:00:07+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
+   "id": "RGym7SOW-qQ",
+   "title": "What’s Really Happening Now Beneath Yellowstone? The Explosions Explained",
+   "published": "2026-12-05T23:00:34+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
+   "id": "D7tBJJyPnmQ",
+   "title": "Christmas SURPRISE!",
+   "published": "2026-12-05T18:30:18+00:00",
+   "channel": "UCvthuVsurPaVz2a7_4LepGg"
+  },
+  {
    "id": "-n3c1BKe02w",
    "title": "Scientists Fear a Massive Earthquake Is Building Beneath the Himalayas",
-   "published": "2026-12-05T18:09:27+00:00",
+   "published": "2026-12-05T18:00:28+00:00",
    "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
   },
   {
@@ -312,14 +330,8 @@
    "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
   },
   {
-   "id": "DMtxyp5hI70",
-   "title": "Megalodon Wasn't Just a Bigger Great White – Scientists Got It Wrong",
-   "published": "2026-11-29T23:00:34+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
-  },
-  {
    "id": "lr2DPiKZw98",
-   "title": "20,000 Brick LEGO Cat Mosaics!",
+   "title": "I Built GIANT LEGO Mosaics of My Cats!",
    "published": "2026-11-29T17:00:34+00:00",
    "channel": "UCq4qiifOaFGW3a2oljSfxUg"
   },
@@ -328,12 +340,6 @@
    "title": "DAVID'S 18TH BIRTHDAY TRIP!!",
    "published": "2026-11-29T17:00:33+00:00",
    "channel": "UCvthuVsurPaVz2a7_4LepGg"
-  },
-  {
-   "id": "TXvdKP9KVfw",
-   "title": "Why Voyager 1 Has Never Crashed Into Anything in 49 Years",
-   "published": "2026-11-29T17:00:12+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
   },
   {
    "id": "Ef-FQjWSZ4U",
@@ -361,7 +367,7 @@
   },
   {
    "id": "DrMw8fOxTGk",
-   "title": "I Ate At Every Country’s Best Restaurant",
+   "title": "I Ate At The World's Best Restaurants",
    "published": "2026-11-28T17:00:11+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -798,12 +804,6 @@
    "channel": "UCUHwBudrD5mZ8dgRnf0Jt8A"
   },
   {
-   "id": "cPUuVUFooQ0",
-   "title": "Michael's Room Tour",
-   "published": "2026-11-06T19:00:29+00:00",
-   "channel": "UCvthuVsurPaVz2a7_4LepGg"
-  },
-  {
    "id": "HCmDbxh-vko",
    "title": "🪄 Nanny Plum Loses Her Magic Licence! 🐸 | Ben & Holly | Cartoons for Kids",
    "published": "2026-11-02T11:30:18+00:00",
@@ -1219,7 +1219,7 @@
   },
   {
    "id": "oJhdpGp2r-8",
-   "title": "I Cooked For EVERY Football Star",
+   "title": "I Cooked For EVERY Soccer Star",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1231,7 +1231,7 @@
   },
   {
    "id": "xReCiWbe1UQ",
-   "title": "Which YouTuber Is The Best Chef?",
+   "title": "Which YouTuber Is The Best Cook?",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1489,7 +1489,7 @@
   },
   {
    "id": "tP_x_ctVz3Y",
-   "title": "I Cooked YouTuber's Strangest Last Meals",
+   "title": "I Ranked EVERY YouTubers Last Meal",
    "published": "2026-10-03T16:00:12+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1932,5 +1932,5 @@
    "upnext": true
   }
  ],
- "updated": "2026-12-05T18:09:34Z"
+ "updated": "2026-12-06T02:26:35Z"
 }
