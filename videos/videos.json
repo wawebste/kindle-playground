@@ -78,6 +78,12 @@
  ],
  "videos": [
   {
+   "id": "Z2NlQk6ZO9k",
+   "title": "I Still Call Australia Home 🇦🇺 | Bluey and @Qantas",
+   "published": "2026-12-07T10:22:39+00:00",
+   "channel": "UCVzLLZkDuFGAE2BGdBuBNBg"
+  },
+  {
    "id": "c6S5j7hqQj8",
    "title": "Australia Has a Hidden Twin Deep Underground",
    "published": "2026-12-07T01:00:30+00:00",
@@ -379,7 +385,7 @@
   },
   {
    "id": "DrMw8fOxTGk",
-   "title": "I Ate At Every Country’s Best Restaurant",
+   "title": "I Tried Every Country’s Best Restaurant",
    "published": "2026-11-28T17:00:11+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -756,12 +762,6 @@
    "channel": "UCu7IDy0y-ZA0qaG51wrQY6w"
   },
   {
-   "id": "vee1E9RpIiM",
-   "title": "2 HOURS of Games | Bingo Does a Handstand for Nana! 💙 🙌 👵 | Bluey",
-   "published": "2026-11-09T16:00:16+00:00",
-   "channel": "UCVzLLZkDuFGAE2BGdBuBNBg"
-  },
-  {
    "id": "xTXmr7vUBfM",
    "title": "George Paints A BIG Picture🎨🏞️ 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
    "published": "2026-11-08T15:00:34+00:00",
@@ -781,7 +781,7 @@
   },
   {
    "id": "9ZqdgmaO6gM",
-   "title": "What Can You Cook With $10,000?",
+   "title": "$1 vs $10,000 Food Mystery Box",
    "published": "2026-11-07T17:00:35+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1213,7 +1213,7 @@
   },
   {
    "id": "KqTAVprbJmg",
-   "title": "$1 vs $100,000 Hotel Food",
+   "title": "I Ate $100,000 Hotel Food",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1231,7 +1231,7 @@
   },
   {
    "id": "xReCiWbe1UQ",
-   "title": "Which YouTuber Is The Best Cook?",
+   "title": "Which YouTuber Is The Best Chef?",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1249,7 +1249,7 @@
   },
   {
    "id": "zpIhFHYFeew",
-   "title": "I Ate The World's Best Sandwich",
+   "title": "Which Country Makes The Best Sandwich?",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1489,7 +1489,7 @@
   },
   {
    "id": "tP_x_ctVz3Y",
-   "title": "I Ranked EVERY YouTubers Last Meal",
+   "title": "I Cooked YouTuber's Strangest Last Meals",
    "published": "2026-10-03T16:00:12+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1932,5 +1932,5 @@
    "upnext": true
   }
  ],
- "updated": "2026-12-07T02:39:53Z"
+ "updated": "2026-12-07T23:00:22Z"
 }
