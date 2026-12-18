@@ -78,6 +78,18 @@
  ],
  "videos": [
   {
+   "id": "KXN9B_WAOHY",
+   "title": "Vacation Time😄☀️ 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
+   "published": "2026-12-18T15:00:12+00:00",
+   "channel": "UCu7IDy0y-ZA0qaG51wrQY6w"
+  },
+  {
+   "id": "lwUvgbrVApM",
+   "title": "Peppa Pig Tales 2026 ✨Peppa Becomes a WIZARD! 🧙Magic School! | BRAND NEW Tales Minisodes",
+   "published": "2026-12-18T10:00:25+00:00",
+   "channel": "UCAOtE1V7Ots4DjM8JLlrYgg"
+  },
+  {
    "id": "lXwYKVcuXFA",
    "title": "Everyone Once Wanted This Part of Canada… Now Nobody Seems to Care",
    "published": "2026-12-18T00:00:28+00:00",
@@ -259,7 +271,7 @@
   },
   {
    "id": "xHEtGfkT7fs",
-   "title": "Bluey Bebop Jingle Bells! 🎶 🎅 | Musical Moments  🎹 | Bluey",
+   "title": "1 HOUR+ 🎄 | Bluey Bebop Jingle Bells! 🎶 🎅 | Lucky's Dad on the Piano 🎹 | Bluey",
    "published": "2026-12-13T16:00:08+00:00",
    "channel": "UCVzLLZkDuFGAE2BGdBuBNBg"
   },
@@ -637,7 +649,7 @@
   },
   {
    "id": "cmGMlzXlbUQ",
-   "title": "I Cooked Steak with Lightning",
+   "title": "I Caught Lightning in a Bottle",
    "published": "2026-11-27T14:00:02+00:00",
    "channel": "UCY1kMZp36IQSyNx_9h4mpCg"
   },
@@ -688,12 +700,6 @@
    "title": "Tree Climbing Secrets From George 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
    "published": "2026-11-24T15:00:25+00:00",
    "channel": "UCu7IDy0y-ZA0qaG51wrQY6w"
-  },
-  {
-   "id": "NWB5FMX9Wu4",
-   "title": "Peppa Pig’s BROKEN Arm X-Ray! | Christmas Day at the Hospital | BRAND NEW Stories | 20 Minutes",
-   "published": "2026-11-24T14:15:37+00:00",
-   "channel": "UCAOtE1V7Ots4DjM8JLlrYgg"
   },
   {
    "id": "O2RPFZBwWq0",
@@ -760,12 +766,6 @@
    "title": "You Can Only Have TWO Oreos",
    "published": "2026-11-19T19:00:19+00:00",
    "channel": "UCvthuVsurPaVz2a7_4LepGg"
-  },
-  {
-   "id": "s3I0CM0_zso",
-   "title": "The Beginning Of A New Season🙊🍂 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
-   "published": "2026-11-19T15:00:10+00:00",
-   "channel": "UCu7IDy0y-ZA0qaG51wrQY6w"
   },
   {
    "id": "gfqpGCWXtNE",
@@ -1231,13 +1231,13 @@
   },
   {
    "id": "KqTAVprbJmg",
-   "title": "I Tried A $100,000 Hotel Meal",
+   "title": "$1 vs $100,000 Hotel Food",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
   {
    "id": "oJhdpGp2r-8",
-   "title": "I Cooked Soccer Stars' Favorite Meal",
+   "title": "I Cooked Soccer Stars' Favorite Food",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1261,7 +1261,7 @@
   },
   {
    "id": "IzGqMpBIs8o",
-   "title": "I Cooked Against EVERY YouTube Chef",
+   "title": "I Challenged EVERY YouTube Chef",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1285,7 +1285,7 @@
   },
   {
    "id": "73tpsJeIsHU",
-   "title": "I Cooked Against The Sidemen",
+   "title": "Pro Chef VS The Sidemen",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1495,7 +1495,7 @@
   },
   {
    "id": "tP_x_ctVz3Y",
-   "title": "I Ranked EVERY YouTuber's Last Meal!",
+   "title": "I Ranked EVERY YouTuber's Last Meal",
    "published": "2026-10-03T16:00:12+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1942,5 +1942,5 @@
    "upnext": true
   }
  ],
- "updated": "2026-12-18T00:46:06Z"
+ "updated": "2026-12-18T15:50:44Z"
 }
