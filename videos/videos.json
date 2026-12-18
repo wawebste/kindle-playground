@@ -78,6 +78,24 @@
  ],
  "videos": [
   {
+   "id": "lXwYKVcuXFA",
+   "title": "Everyone Once Wanted This Part of Canada… Now Nobody Seems to Care",
+   "published": "2026-12-18T00:00:28+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
+   "id": "Jv1YgqPFSAQ",
+   "title": "Voyager Discovered Something Strange Beyond the Solar System",
+   "published": "2026-12-17T23:00:07+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
+   "id": "9VY6zODHtWA",
+   "title": "Poor Michael.......",
+   "published": "2026-12-17T19:00:19+00:00",
+   "channel": "UCvthuVsurPaVz2a7_4LepGg"
+  },
+  {
    "id": "nIeAqpLJlT4",
    "title": "Plant Seeds With George! 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
    "published": "2026-12-17T15:00:02+00:00",
@@ -199,7 +217,7 @@
   },
   {
    "id": "CW4-OXVYlMQ",
-   "title": "Decorating for Christmas 2026 🌲Family Fun Pack",
+   "title": "Decorating for Christmas 🌲Family Fun Pack 2026",
    "published": "2026-12-14T15:00:35+00:00",
    "channel": "UCvthuVsurPaVz2a7_4LepGg"
   },
@@ -304,18 +322,6 @@
    "title": "Barbie & Ken Doll Family Christmas Parade Story",
    "published": "2026-12-12T14:00:34+00:00",
    "channel": "UCubmcUb9xSSJB_U8Wz4rQ-Q"
-  },
-  {
-   "id": "SfUyhLCqFAA",
-   "title": "The World’s Most Dangerous Supervolcano Is Waking Up Again",
-   "published": "2026-12-12T00:00:11+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
-  },
-  {
-   "id": "lQL9o77WJOY",
-   "title": "This Country Will Survive the End of Civilization",
-   "published": "2026-12-11T23:00:28+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
   },
   {
    "id": "NDKKBYxE-00",
@@ -631,7 +637,7 @@
   },
   {
    "id": "cmGMlzXlbUQ",
-   "title": "I Caught Lightning in a Bottle",
+   "title": "I Cooked Steak with Lightning",
    "published": "2026-11-27T14:00:02+00:00",
    "channel": "UCY1kMZp36IQSyNx_9h4mpCg"
   },
@@ -760,12 +766,6 @@
    "title": "The Beginning Of A New Season🙊🍂 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
    "published": "2026-11-19T15:00:10+00:00",
    "channel": "UCu7IDy0y-ZA0qaG51wrQY6w"
-  },
-  {
-   "id": "ONsACzNu9gY",
-   "title": "Night Pool Tour - Family Fun Pack",
-   "published": "2026-11-18T19:00:34+00:00",
-   "channel": "UCvthuVsurPaVz2a7_4LepGg"
   },
   {
    "id": "gfqpGCWXtNE",
@@ -1237,25 +1237,25 @@
   },
   {
    "id": "oJhdpGp2r-8",
-   "title": "I Cooked For EVERY Soccer Star",
+   "title": "I Cooked Soccer Stars' Favorite Meal",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
   {
    "id": "4mGVkTCx2ls",
-   "title": "$1 vs $100,000 Rare Food",
+   "title": "$1 vs $100,000 Exotic Food",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
   {
    "id": "xReCiWbe1UQ",
-   "title": "Which YouTuber Is The Best Chef?",
+   "title": "Which YouTuber Is The Best Cook?",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
   {
    "id": "GPgW3MWmQwM",
-   "title": "Eating Food In EVERY Color!",
+   "title": "I Ate Rare Food In EVERY Color",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1285,7 +1285,7 @@
   },
   {
    "id": "73tpsJeIsHU",
-   "title": "Pro Chef VS The Sidemen",
+   "title": "I Cooked Against The Sidemen",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1942,5 +1942,5 @@
    "upnext": true
   }
  ],
- "updated": "2026-12-17T15:52:51Z"
+ "updated": "2026-12-18T00:46:06Z"
 }
