@@ -78,6 +78,24 @@
  ],
  "videos": [
   {
+   "id": "CpQzLvqP4CQ",
+   "title": "2 HOURS! 🎁 | Bluey Plays Pass the Parcel 💙 | Bluey",
+   "published": "2026-12-22T16:00:31+00:00",
+   "channel": "UCVzLLZkDuFGAE2BGdBuBNBg"
+  },
+  {
+   "id": "LzeXjdSSQ5c",
+   "title": "Lost on the Bus Route! Map Adventure! 🗺️🚕 🐵 Curious George 🐵 Kids Cartoon",
+   "published": "2026-12-22T15:00:15+00:00",
+   "channel": "UCu7IDy0y-ZA0qaG51wrQY6w"
+  },
+  {
+   "id": "wEKLLaoukmo",
+   "title": "Peppa Pig Has LUNCH at the CHRISTMAS Buffet! 🎄🍽️ Festive Food Feast | BRAND NEW Stories | 20 Mins",
+   "published": "2026-12-22T14:00:07+00:00",
+   "channel": "UCAOtE1V7Ots4DjM8JLlrYgg"
+  },
+  {
    "id": "TNkk-PniaFs",
    "title": "We Removed Antarctica's Ice to See What It's Hiding",
    "published": "2026-12-22T00:00:20+00:00",
@@ -451,7 +469,7 @@
   },
   {
    "id": "xHEtGfkT7fs",
-   "title": "Bluey Bebop Jingle Bells! 🎶 🎅 | Musical Moments  🎹 | Bluey",
+   "title": "1 HOUR+ 🎄 | Bluey Bebop Jingle Bells! 🎶 🎅 | Lucky's Dad on the Piano 🎹 | Bluey",
    "published": "2026-12-13T16:00:08+00:00",
    "channel": "UCVzLLZkDuFGAE2BGdBuBNBg"
   },
@@ -822,28 +840,10 @@
    "channel": "UCu7IDy0y-ZA0qaG51wrQY6w"
   },
   {
-   "id": "v6NXyo1WXUo",
-   "title": "Peppa Pig Celebrates THANKSGIVING! 🥧 Aunt Dottie Visits From America 🍽️ BRAND NEW Stories | 3 Hours",
-   "published": "2026-11-26T14:15:08+00:00",
-   "channel": "UCAOtE1V7Ots4DjM8JLlrYgg"
-  },
-  {
-   "id": "gWb2HshluCw",
-   "title": "1 HOUR 🎊 | Bluey Games at Nana's ☺️ 💙 | Charades + MORE 🩰 | Bluey",
-   "published": "2026-11-25T16:00:06+00:00",
-   "channel": "UCVzLLZkDuFGAE2BGdBuBNBg"
-  },
-  {
    "id": "L2V896xAfpg",
    "title": "LEGO Skyscraper CHALLENGE!",
    "published": "2026-11-24T17:00:02+00:00",
    "channel": "UCq4qiifOaFGW3a2oljSfxUg"
-  },
-  {
-   "id": "oz0AXmmBUgM",
-   "title": "Tree Climbing Secrets From George 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
-   "published": "2026-11-24T15:00:25+00:00",
-   "channel": "UCu7IDy0y-ZA0qaG51wrQY6w"
   },
   {
    "id": "A4MXjKdbU7U",
@@ -1273,7 +1273,7 @@
   },
   {
    "id": "oJhdpGp2r-8",
-   "title": "I Cooked Soccer Stars' Favorite Food",
+   "title": "I Cooked For EVERY Soccer Star",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1942,5 +1942,5 @@
    "upnext": true
   }
  ],
- "updated": "2026-12-22T02:44:02Z"
+ "updated": "2026-12-22T16:56:50Z"
 }
