@@ -78,6 +78,24 @@
  ],
  "videos": [
   {
+   "id": "haHjwJVGHHM",
+   "title": "A New Ocean Is Forming in the Middle of Africa",
+   "published": "2026-12-23T00:00:12+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
+   "id": "nWmgCReZyZY",
+   "title": "HAPPY BIRTHDAY ZAC & CHRIS!!!!!",
+   "published": "2026-12-22T18:00:26+00:00",
+   "channel": "UCvthuVsurPaVz2a7_4LepGg"
+  },
+  {
+   "id": "xtNi_zrG9q8",
+   "title": "Something Massive Is Hidden Under the Sahara and Scientists Cannot Explain Who Built It",
+   "published": "2026-12-22T18:00:21+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
    "id": "CpQzLvqP4CQ",
    "title": "2 HOURS! 🎁 | Bluey Plays Pass the Parcel 💙 | Bluey",
    "published": "2026-12-22T16:00:31+00:00",
@@ -390,12 +408,6 @@
    "channel": "UCvthuVsurPaVz2a7_4LepGg"
   },
   {
-   "id": "ZZALRYMUTxw",
-   "title": "Mysterious 400-Ton Spheres Found at the Bottom of the Ocean",
-   "published": "2026-12-16T16:00:23+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
-  },
-  {
    "id": "QAAoZOmkFQQ",
    "title": "2 HOURS 💙 🎶 | Bluey Turns Into a Statue! 🗿 | Bluey",
    "published": "2026-12-16T16:00:18+00:00",
@@ -406,12 +418,6 @@
    "title": "Peppa Pig Gets CAUGHT with MUDDY BOOTS! 😳 Muddy Bob at Suzy's House | BRAND NEW Stories | 4 Hours",
    "published": "2026-12-16T13:00:23+00:00",
    "channel": "UCAOtE1V7Ots4DjM8JLlrYgg"
-  },
-  {
-   "id": "rvtzJff6gMI",
-   "title": "Why 95% of Egyptians Live in One Tiny Strip of Land",
-   "published": "2026-12-16T13:00:03+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
   },
   {
    "id": "aLslb_iIagw",
@@ -876,12 +882,6 @@
    "channel": "UCUHwBudrD5mZ8dgRnf0Jt8A"
   },
   {
-   "id": "92yaYo5UzEo",
-   "title": "40+ Bags, 8 Kids, HOW DID WE DO IT?!!",
-   "published": "2026-11-20T19:00:12+00:00",
-   "channel": "UCvthuVsurPaVz2a7_4LepGg"
-  },
-  {
    "id": "gfqpGCWXtNE",
    "title": "Cat vs. WORLD'S BIGGEST LEGO Set",
    "published": "2026-11-16T17:00:05+00:00",
@@ -1273,7 +1273,7 @@
   },
   {
    "id": "oJhdpGp2r-8",
-   "title": "I Cooked For EVERY Soccer Star",
+   "title": "I Cooked Soccer Stars' Favorite Meal",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1942,5 +1942,5 @@
    "upnext": true
   }
  ],
- "updated": "2026-12-22T16:56:50Z"
+ "updated": "2026-12-23T01:28:09Z"
 }
