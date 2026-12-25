@@ -78,6 +78,18 @@
  ],
  "videos": [
   {
+   "id": "HH44lfrhbCk",
+   "title": "A 40,000-Year-Old Virus Is Waking Up in Antarctica",
+   "published": "2026-12-25T00:00:06+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
+   "id": "hNu3SG5XULM",
+   "title": "Why NASA Still Can't Solve the Mars Return Problem",
+   "published": "2026-12-24T23:00:17+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
    "id": "-ChUf44TUs8",
    "title": "Bluey's Silent Night Before Christmas 😴 ✨ | Festive Fun for Christmas Eve 🎅 | Bluey",
    "published": "2026-12-24T16:00:14+00:00",
@@ -432,22 +444,10 @@
    "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
   },
   {
-   "id": "MqI8oboB83Q",
-   "title": "Scientists Can't Explain How These Ancient Structures Were Built?",
-   "published": "2026-12-18T23:15:01+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
-  },
-  {
    "id": "WXa-k4pudXc",
    "title": "George's Christmas Spectacular!  🎄🐵 Curious George: A Very Monkey Christmas",
    "published": "2026-12-18T18:00:32+00:00",
    "channel": "UCu7IDy0y-ZA0qaG51wrQY6w"
-  },
-  {
-   "id": "TEKUhw1q0B0",
-   "title": "Earth Never Stops Moving - Here's Where It's Taking Us",
-   "published": "2026-12-18T16:00:01+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
   },
   {
    "id": "KXN9B_WAOHY",
@@ -1273,7 +1273,7 @@
   },
   {
    "id": "oJhdpGp2r-8",
-   "title": "I Cooked Soccer Stars' Favorite Meal",
+   "title": "I Cooked Soccer Stars' Favorite Food",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1942,5 +1942,5 @@
    "upnext": true
   }
  ],
- "updated": "2026-12-24T16:37:42Z"
+ "updated": "2026-12-25T01:26:32Z"
 }
