@@ -78,6 +78,36 @@
  ],
  "videos": [
   {
+   "id": "ZztdHO_weck",
+   "title": "3I/ATLAS Is a Message from Another Star System, Scientists Say",
+   "published": "2026-12-25T16:00:11+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
+   "id": "MoLxrIkHbkA",
+   "title": "World’s Longest Spaghetti Noodle! 🍝📏 🐵 Curious George 🐵 Kids Cartoon",
+   "published": "2026-12-25T15:00:11+00:00",
+   "channel": "UCu7IDy0y-ZA0qaG51wrQY6w"
+  },
+  {
+   "id": "Vd0ZKnoib7A",
+   "title": "I Finally Have My Dream Job",
+   "published": "2026-12-25T14:00:01+00:00",
+   "channel": "UCY1kMZp36IQSyNx_9h4mpCg"
+  },
+  {
+   "id": "UG7FcbHRuKM",
+   "title": "I Built a CITY For My CATS!",
+   "published": "2026-12-25T12:00:23+00:00",
+   "channel": "UCq4qiifOaFGW3a2oljSfxUg"
+  },
+  {
+   "id": "5n624kyN-DA",
+   "title": "Peppa Pig Tales 2026 🚂 Peppa's CHRISTMAS Lights TRAIN!🎄Present Delivery | BRAND NEW Minisodes",
+   "published": "2026-12-25T10:00:34+00:00",
+   "channel": "UCAOtE1V7Ots4DjM8JLlrYgg"
+  },
+  {
    "id": "HH44lfrhbCk",
    "title": "A 40,000-Year-Old Virus Is Waking Up in Antarctica",
    "published": "2026-12-25T00:00:06+00:00",
@@ -438,12 +468,6 @@
    "channel": "UCAOtE1V7Ots4DjM8JLlrYgg"
   },
   {
-   "id": "jospYT4pR5U",
-   "title": "The Great Sphinx May Be Hiding Something MUCH Bigger Than We Thought",
-   "published": "2026-12-19T00:00:13+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
-  },
-  {
    "id": "WXa-k4pudXc",
    "title": "George's Christmas Spectacular!  🎄🐵 Curious George: A Very Monkey Christmas",
    "published": "2026-12-18T18:00:32+00:00",
@@ -792,12 +816,6 @@
    "channel": "UCAOtE1V7Ots4DjM8JLlrYgg"
   },
   {
-   "id": "lo1wzf9WHWw",
-   "title": "Peppa Pig Tales 🤢 George Gets SICK! | Catching a Cold! 🌡️   LEGO DUPLO Peppa Pig Stories",
-   "published": "2026-12-02T12:00:17+00:00",
-   "channel": "UCAOtE1V7Ots4DjM8JLlrYgg"
-  },
-  {
    "id": "eto4Pbq71i8",
    "title": "Michael Learns to Crawl *family fun pack throwback*",
    "published": "2026-12-01T19:00:06+00:00",
@@ -877,7 +895,7 @@
   },
   {
    "id": "cmGMlzXlbUQ",
-   "title": "I Cooked Steak with Lightning",
+   "title": "I Caught Lightning in a Bottle",
    "published": "2026-11-27T14:00:02+00:00",
    "channel": "UCY1kMZp36IQSyNx_9h4mpCg"
   },
@@ -1170,12 +1188,6 @@
    "channel": "UCq4qiifOaFGW3a2oljSfxUg"
   },
   {
-   "id": "EldMeRSdqtc",
-   "title": "Kitten Vs. Robots!",
-   "published": "2026-10-18T15:45:49+00:00",
-   "channel": "UCq4qiifOaFGW3a2oljSfxUg"
-  },
-  {
    "id": "S7UM5lSgAg8",
    "title": "I Engineered The Perfect First Date",
    "published": "2026-10-18T15:45:49+00:00",
@@ -1260,12 +1272,6 @@
    "channel": "UCY1kMZp36IQSyNx_9h4mpCg"
   },
   {
-   "id": "Twn_4AW0M6U",
-   "title": "My Rock, Paper, Scissors Robot Never Loses (+9 Other Inventions)",
-   "published": "2026-10-18T15:45:49+00:00",
-   "channel": "UCY1kMZp36IQSyNx_9h4mpCg"
-  },
-  {
    "id": "KqTAVprbJmg",
    "title": "$1 vs $100,000 Hotel Food",
    "published": "2026-10-18T15:45:49+00:00",
@@ -1273,7 +1279,7 @@
   },
   {
    "id": "oJhdpGp2r-8",
-   "title": "I Cooked Soccer Stars' Favorite Food",
+   "title": "I Cooked Soccer Stars' Favorite Meal",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1942,5 +1948,5 @@
    "upnext": true
   }
  ],
- "updated": "2026-12-25T01:26:32Z"
+ "updated": "2026-12-25T16:40:56Z"
 }
