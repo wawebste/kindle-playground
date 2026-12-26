@@ -78,6 +78,18 @@
  ],
  "videos": [
   {
+   "id": "KyuRRyday6o",
+   "title": "Barbie & Ken Doll Family New Year's Resolution Story",
+   "published": "2026-12-26T14:00:28+00:00",
+   "channel": "UCubmcUb9xSSJB_U8Wz4rQ-Q"
+  },
+  {
+   "id": "57cTrv_MxZE",
+   "title": "Peppa Pig Tales 2026 🍫 Peppa Builds a GIANT CHOCOLATE Digger! 🚜 BRAND NEW Tales Minisodes",
+   "published": "2026-12-26T10:00:00+00:00",
+   "channel": "UCAOtE1V7Ots4DjM8JLlrYgg"
+  },
+  {
    "id": "6K6fza7PGgw",
    "title": "The Pyramid's Hidden Corridor Could Reveal How It Was Built",
    "published": "2026-12-26T00:00:11+00:00",
@@ -822,12 +834,6 @@
    "channel": "UCVzLLZkDuFGAE2BGdBuBNBg"
   },
   {
-   "id": "O6LtTUu-cPg",
-   "title": "Peppa Pig & Suzy Meet Mr Beaver! 🦫 Building a Beaver Dam on Holiday | BRAND NEW Stories | 4 Hours",
-   "published": "2026-12-02T14:15:04+00:00",
-   "channel": "UCAOtE1V7Ots4DjM8JLlrYgg"
-  },
-  {
    "id": "eto4Pbq71i8",
    "title": "Michael Learns to Crawl *family fun pack throwback*",
    "published": "2026-12-01T19:00:06+00:00",
@@ -856,12 +862,6 @@
    "title": "DAVID'S 18TH BIRTHDAY TRIP!!",
    "published": "2026-11-29T17:00:33+00:00",
    "channel": "UCvthuVsurPaVz2a7_4LepGg"
-  },
-  {
-   "id": "Ef-FQjWSZ4U",
-   "title": "Naughtiest Puppy At School 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
-   "published": "2026-11-29T15:00:36+00:00",
-   "channel": "UCu7IDy0y-ZA0qaG51wrQY6w"
   },
   {
    "id": "kHQ7zXKyUQ8",
@@ -1285,7 +1285,7 @@
   },
   {
    "id": "oJhdpGp2r-8",
-   "title": "I Cooked For EVERY Soccer Star",
+   "title": "I Cooked Soccer Stars' Favorite Meal",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1297,7 +1297,7 @@
   },
   {
    "id": "xReCiWbe1UQ",
-   "title": "Which YouTuber Is The Best Cook?",
+   "title": "Which YouTuber Is The Best Chef?",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1333,7 +1333,7 @@
   },
   {
    "id": "73tpsJeIsHU",
-   "title": "I Cooked Against The Sidemen",
+   "title": "Pro Chef VS The Sidemen",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1388,12 +1388,6 @@
   {
    "id": "BpKX7oJUNJU",
    "title": "Barbie Doll Family Toddlers Lost at the Carnival",
-   "published": "2026-10-18T15:45:49+00:00",
-   "channel": "UCubmcUb9xSSJB_U8Wz4rQ-Q"
-  },
-  {
-   "id": "DRY6L73Ui08",
-   "title": "Barbie & Ken Doll Family Wedding Day Story",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCubmcUb9xSSJB_U8Wz4rQ-Q"
   },
@@ -1948,5 +1942,5 @@
    "upnext": true
   }
  ],
- "updated": "2026-12-26T01:18:58Z"
+ "updated": "2026-12-26T15:45:28Z"
 }
