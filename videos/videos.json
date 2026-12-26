@@ -78,6 +78,30 @@
  ],
  "videos": [
   {
+   "id": "6K6fza7PGgw",
+   "title": "The Pyramid's Hidden Corridor Could Reveal How It Was Built",
+   "published": "2026-12-26T00:00:11+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
+   "id": "E2bk7ZE59pE",
+   "title": "Helping dad | Topsy & Tim - WildBrain | Kid Movies",
+   "published": "2026-12-26T00:00:03+00:00",
+   "channel": "UCUHwBudrD5mZ8dgRnf0Jt8A"
+  },
+  {
+   "id": "d77jFxBQDVA",
+   "title": "A LOST Continent Finally Found - You've Never Heard of It",
+   "published": "2026-12-25T23:00:31+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
+   "id": "P3h9ph7CdqU",
+   "title": "We Wish You a Merry Christmas - Family Fun Pack Sings in 2014",
+   "published": "2026-12-25T19:00:06+00:00",
+   "channel": "UCvthuVsurPaVz2a7_4LepGg"
+  },
+  {
    "id": "ZztdHO_weck",
    "title": "3I/ATLAS Is a Message from Another Star System, Scientists Say",
    "published": "2026-12-25T16:00:11+00:00",
@@ -97,7 +121,7 @@
   },
   {
    "id": "UG7FcbHRuKM",
-   "title": "I Built a CITY For My CATS!",
+   "title": "Cats vs. Cardboard City",
    "published": "2026-12-25T12:00:23+00:00",
    "channel": "UCq4qiifOaFGW3a2oljSfxUg"
   },
@@ -426,22 +450,10 @@
    "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
   },
   {
-   "id": "TqUD3eJKDK4",
-   "title": "Archaeologists Just Found a Massive Hidden Sealed Tomb in Peru",
-   "published": "2026-12-19T19:00:19+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
-  },
-  {
    "id": "rNmLFqBeg6k",
    "title": "CHLOE'S CHRISTMAS HAUL",
    "published": "2026-12-19T18:00:38+00:00",
    "channel": "UCvthuVsurPaVz2a7_4LepGg"
-  },
-  {
-   "id": "UeYDQH5jn2Q",
-   "title": "Scientists Found an Earth-Like Planet With TWO Suns Close to Us",
-   "published": "2026-12-19T18:00:15+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
   },
   {
    "id": "weAb6lw617k",
@@ -882,12 +894,6 @@
    "channel": "UCUHwBudrD5mZ8dgRnf0Jt8A"
   },
   {
-   "id": "QFTx-Fy8Iq4",
-   "title": "OWEN BROKE HIS ADULT TOOTH😳😭",
-   "published": "2026-11-27T17:00:05+00:00",
-   "channel": "UCvthuVsurPaVz2a7_4LepGg"
-  },
-  {
    "id": "klyUCpCmgz8",
    "title": "Engineers vs Red Bull's Craziest Race",
    "published": "2026-11-27T14:00:13+00:00",
@@ -895,7 +901,7 @@
   },
   {
    "id": "cmGMlzXlbUQ",
-   "title": "I Caught Lightning in a Bottle",
+   "title": "I Cooked Steak with Lightning",
    "published": "2026-11-27T14:00:02+00:00",
    "channel": "UCY1kMZp36IQSyNx_9h4mpCg"
   },
@@ -1279,7 +1285,7 @@
   },
   {
    "id": "oJhdpGp2r-8",
-   "title": "I Cooked Soccer Stars' Favorite Meal",
+   "title": "I Cooked For EVERY Soccer Star",
    "published": "2026-10-18T15:45:49+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1408,12 +1414,6 @@
    "title": "Barbie & Ken Doll Family Happy Meal Boo Buckets",
    "published": "2026-10-17T13:00:13+00:00",
    "channel": "UCubmcUb9xSSJB_U8Wz4rQ-Q"
-  },
-  {
-   "id": "vwV2aJZX64c",
-   "title": "Surprise Ukulele Music Party! | Topsy & Tim - WildBrain | Kid Movies",
-   "published": "2026-10-16T23:00:22+00:00",
-   "channel": "UCUHwBudrD5mZ8dgRnf0Jt8A"
   },
   {
    "id": "xACPFVd5v_A",
@@ -1948,5 +1948,5 @@
    "upnext": true
   }
  ],
- "updated": "2026-12-25T16:40:56Z"
+ "updated": "2026-12-26T01:18:58Z"
 }
