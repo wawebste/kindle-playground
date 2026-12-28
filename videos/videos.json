@@ -78,6 +78,12 @@
  ],
  "videos": [
   {
+   "id": "Kts8A9p3YKY",
+   "title": "24 Hours with 8 Kids on Christmas 2026",
+   "published": "2026-12-28T17:00:25+00:00",
+   "channel": "UCvthuVsurPaVz2a7_4LepGg"
+  },
+  {
    "id": "KZO66LJF7xM",
    "title": "The REAL Reason Scientists Stopped Exploring the Mariana Trench",
    "published": "2026-12-28T01:00:28+00:00",
@@ -858,12 +864,6 @@
    "channel": "UCvthuVsurPaVz2a7_4LepGg"
   },
   {
-   "id": "dozsaCvtbDY",
-   "title": "George's New Wriggly Worm Friend🪱 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
-   "published": "2026-12-01T15:00:06+00:00",
-   "channel": "UCu7IDy0y-ZA0qaG51wrQY6w"
-  },
-  {
    "id": "lr2DPiKZw98",
    "title": "20,000 Brick LEGO Cat Mosaics!",
    "published": "2026-11-29T17:00:34+00:00",
@@ -880,12 +880,6 @@
    "title": "Secret Gift on Big the Day! | Topsy & Tim - WildBrain | Kid Movies",
    "published": "2026-11-28T23:00:08+00:00",
    "channel": "UCUHwBudrD5mZ8dgRnf0Jt8A"
-  },
-  {
-   "id": "RdF9H9-8_iQ",
-   "title": "Thanksgiving 2026 🦃 Family Fun Pack",
-   "published": "2026-11-28T20:11:49+00:00",
-   "channel": "UCvthuVsurPaVz2a7_4LepGg"
   },
   {
    "id": "DrMw8fOxTGk",
@@ -1689,6 +1683,7 @@
   "97W5LpHhviI",
   "9rNG1X2HxEs",
   "A9PGcowMuCw",
+  "AEN3EPkwzPg",
   "B88U5FdsYYE",
   "BNGiipOZGqQ",
   "CDxDQHFtng0",
@@ -1697,6 +1692,7 @@
   "F0d-MLL-hHk",
   "FJX3MJYOsKo",
   "G5HNPyDKmXw",
+  "G99ycZV6g1g",
   "GF_qEM_vUwo",
   "GJuO4MzYrtI",
   "GRbokvmv-2M",
@@ -1704,6 +1700,8 @@
   "HlEWJ-KS4F0",
   "HumwgA8byDU",
   "I13cB3DJbvo",
+  "Irv4Q2Uqkrg",
+  "KIUdegPPCIQ",
   "KLJxCWeYGoE",
   "KRr94kDdqaY",
   "KwqeKTM9M_8",
@@ -1712,6 +1710,7 @@
   "Mn2JRWNttAQ",
   "NUVkpWAD548",
   "Nl_hkJRoI2Y",
+  "P1eps8HN2T8",
   "P_BGgtw65BM",
   "Qj0GX3vWexw",
   "RZCZqJQ_lh4",
@@ -1719,9 +1718,11 @@
   "SolluJD0UD0",
   "W6ClUcAXGkw",
   "WMftRkskzro",
+  "WREIaNUq1-c",
   "XzJj1jghcFc",
   "_evhM6-qcV0",
   "ajL47HkZDbU",
+  "ayr091ImrwU",
   "bb-SPm7UUqA",
   "cKrFL4N8s9k",
   "eMG3FWEwJnk",
@@ -1743,10 +1744,12 @@
   "r6W_dmRnzC4",
   "r8cvjJE6X1A",
   "r8zFaVL45Sg",
+  "rW6Z0PKtC84",
   "rm-sKFDBYV0",
   "sRrxI4LQdeo",
   "tbWTiZlwJ3M",
   "tzQOn3mU7EA",
+  "uM-CJOI1KXM",
   "v8p1uRsQYNk",
   "vWk9exk32rc",
   "vy5o01bsRzI",
@@ -1948,5 +1951,5 @@
    "upnext": true
   }
  ],
- "updated": "2026-12-28T01:20:50Z"
+ "updated": "2026-12-28T20:09:55Z"
 }
