@@ -78,6 +78,18 @@
  ],
  "videos": [
   {
+   "id": "oAR5SoC74sc",
+   "title": "Scientists Just Spotted Massive Green Stars Near Earth (Should We Be Worried?)",
+   "published": "2027-01-01T00:00:17+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
+   "id": "HqeQjgq17cs",
+   "title": "After 5,000 Years, We Finally Know the Truth About Stonehenge",
+   "published": "2026-12-31T23:00:23+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
    "id": "ikv-jT8uyAI",
    "title": "2 HOURS 😆 | ﻿Bluey and Bingo take Bob Bilby on an Adventure! 🦘 | Bluey",
    "published": "2026-12-31T16:00:03+00:00",
@@ -294,22 +306,10 @@
    "channel": "UCUHwBudrD5mZ8dgRnf0Jt8A"
   },
   {
-   "id": "d77jFxBQDVA",
-   "title": "A LOST Continent Finally Found - You've Never Heard of It",
-   "published": "2026-12-25T23:00:31+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
-  },
-  {
    "id": "P3h9ph7CdqU",
    "title": "We Wish You a Merry Christmas - Family Fun Pack Sings in 2014",
    "published": "2026-12-25T19:00:06+00:00",
    "channel": "UCvthuVsurPaVz2a7_4LepGg"
-  },
-  {
-   "id": "ZztdHO_weck",
-   "title": "3I/ATLAS Is a Message from Another Star System, Scientists Say",
-   "published": "2026-12-25T16:00:11+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
   },
   {
    "id": "MoLxrIkHbkA",
@@ -559,7 +559,7 @@
   },
   {
    "id": "weAb6lw617k",
-   "title": "Can I Beat Gordon Ramsay?",
+   "title": "I Challenged Gordon Ramsay To A Blind Cook-Off",
    "published": "2026-12-19T17:00:21+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1951,5 +1951,5 @@
    "upnext": true
   }
  ],
- "updated": "2026-12-31T17:20:12Z"
+ "updated": "2027-01-01T01:56:17Z"
 }
