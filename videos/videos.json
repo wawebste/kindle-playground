@@ -78,6 +78,24 @@
  ],
  "videos": [
   {
+   "id": "Wu4sjmMnmFU",
+   "title": "Cleopatra's Lost Tomb May Have Finally Been Found",
+   "published": "2027-01-02T00:00:36+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
+   "id": "jjr8zwxolgo",
+   "title": "Grandma Comes to School | Topsy & Tim - WildBrain | Kid Movies",
+   "published": "2027-01-02T00:00:34+00:00",
+   "channel": "UCUHwBudrD5mZ8dgRnf0Jt8A"
+  },
+  {
+   "id": "3kaq9g4iEeY",
+   "title": "Real Santa Claus' Grave Discovered in Turkey",
+   "published": "2027-01-01T23:00:08+00:00",
+   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
+  },
+  {
    "id": "G59j4DQUWUg",
    "title": "Why We Can't Truly Explore the Sahara Desert",
    "published": "2027-01-01T16:00:18+00:00",
@@ -285,18 +303,6 @@
    "id": "4WJZnSUJKzw",
    "title": "Scientists Found a Potentially Habitable Planet Near Earth",
    "published": "2026-12-26T23:00:18+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
-  },
-  {
-   "id": "iJba358MY4w",
-   "title": "A Potential Second Earth Is Hiding Right Next to Us - Proxima B",
-   "published": "2026-12-26T19:00:27+00:00",
-   "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
-  },
-  {
-   "id": "ndHCasQN_Dk",
-   "title": "Why New York Is Losing People Faster Than Anyone Expected",
-   "published": "2026-12-26T18:00:14+00:00",
    "channel": "UC4rlAVgAK0SGk-yTfe48Qpw"
   },
   {
@@ -577,7 +583,7 @@
   },
   {
    "id": "weAb6lw617k",
-   "title": "Can I Beat Gordon Ramsay?",
+   "title": "I Challenged Gordon Ramsay To A Blind Cook-Off",
    "published": "2026-12-19T17:00:21+00:00",
    "channel": "UCMyOj6fhvKFMjxUCp3b_3gA"
   },
@@ -1042,12 +1048,6 @@
    "title": "Barbie & Ken Doll Family Halloween Costume Shopping",
    "published": "2026-10-24T13:00:17+00:00",
    "channel": "UCubmcUb9xSSJB_U8Wz4rQ-Q"
-  },
-  {
-   "id": "Pi9WjqJEa38",
-   "title": "Secret Hatching Mission! Is It a Dino? | Topsy & Tim - WildBrain | Kid Movies",
-   "published": "2026-10-23T23:00:08+00:00",
-   "channel": "UCUHwBudrD5mZ8dgRnf0Jt8A"
   },
   {
    "id": "vUBKrSwCprY",
@@ -1957,5 +1957,5 @@
    "upnext": true
   }
  ],
- "updated": "2027-01-01T17:35:19Z"
+ "updated": "2027-01-02T02:01:43Z"
 }
